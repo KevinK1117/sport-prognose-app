@@ -5470,7 +5470,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-13T17:00:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1603017": {
       "competition": "Saudi Pro League",
@@ -5559,7 +5559,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-13T17:00:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1603018": {
       "competition": "Saudi Pro League",
@@ -5648,7 +5648,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-13T17:00:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1603019": {
       "competition": "Saudi Pro League",
@@ -5737,7 +5737,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-13T17:00:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1603020": {
       "competition": "Saudi Pro League",
@@ -5826,7 +5826,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-13T17:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1575200": {
       "competition": "Bundesliga",
@@ -10884,25 +10884,25 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1490501": {
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1490505": {
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1490503": {
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635733": {
       "competition": "Champions League",
@@ -10930,7 +10930,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635661": {
       "competition": "Champions League",
@@ -10958,7 +10958,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T01:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635719": {
       "competition": "Champions League",
@@ -10986,7 +10986,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635688": {
       "competition": "Champions League",
@@ -11014,7 +11014,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635693": {
       "competition": "Champions League",
@@ -11042,7 +11042,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635702": {
       "competition": "Champions League",
@@ -11103,7 +11103,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-30T23:30:00+00:00",
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-05"
     },
     "1635655": {
       "competition": "Champions League",
@@ -15537,7 +15537,117 @@
       "home_xg": 3.4,
       "away_xg": 0.27,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1575239": {
+      "competition": "Bundesliga",
+      "date": "2026-12-04T19:30:00+00:00",
+      "home": "Bayern München",
+      "away": "SC Paderborn 07",
+      "home_id": 157,
+      "away_id": 185,
+      "home_xg": 2.94,
+      "away_xg": 2.39,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576251": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-04T17:30:00+00:00",
+      "home": "Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "home_id": 188,
+      "away_id": 183,
+      "home_xg": 0.68,
+      "away_xg": 0.16,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1570473": {
+      "competition": "La Liga",
+      "date": "2026-12-04T20:00:00+00:00",
+      "home": "Alaves",
+      "away": "Espanyol",
+      "home_id": 542,
+      "away_id": 540,
+      "home_xg": 2.65,
+      "away_xg": 1.46,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550218": {
+      "competition": "Serie A",
+      "date": "2026-12-04T19:45:00+00:00",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "home_id": 500,
+      "away_id": 497,
+      "home_xg": 0.95,
+      "away_xg": 2.67,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1552844": {
+      "competition": "Ligue 1",
+      "date": "2026-12-04T19:45:00+00:00",
+      "home": "Toulouse",
+      "away": "Paris Saint Germain",
+      "home_id": 96,
+      "away_id": 85,
+      "home_xg": 0.68,
+      "away_xg": 1.58,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603097": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-04T12:40:00+00:00",
+      "home": "NEOM",
+      "away": "Al Kholood",
+      "home_id": 10513,
+      "away_id": 10509,
+      "home_xg": 1.85,
+      "away_xg": 2.53,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576252": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-04T17:30:00+00:00",
+      "home": "Energie Cottbus",
+      "away": "VfL Osnabrück",
+      "home_id": 1320,
+      "away_id": 1324,
+      "home_xg": 2.02,
+      "away_xg": 2.62,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603092": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-04T12:55:00+00:00",
+      "home": "Al Khaleej Saihat",
+      "away": "Al-Ittihad FC",
+      "home_id": 2928,
+      "away_id": 2938,
+      "home_xg": 1.46,
+      "away_xg": 2.7,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603089": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-04T15:15:00+00:00",
+      "home": "Al-Ahli Jeddah",
+      "away": "Al-Faisaly FC",
+      "home_id": 2929,
+      "away_id": 2930,
+      "home_xg": 3.22,
+      "away_xg": 0.98,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603093": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-04T17:30:00+00:00",
+      "home": "Al-Nassr",
+      "away": "Al-Qadisiyah FC",
+      "home_id": 2939,
+      "away_id": 2933,
+      "home_xg": 3.27,
+      "away_xg": 1.23,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-04T15:47:31.924437+00:00"
+  "updated_at": "2026-12-05T16:14:49.335558+00:00"
 }
