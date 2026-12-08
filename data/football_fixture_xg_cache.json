@@ -6809,7 +6809,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-20T16:00:00+00:00",
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-08"
     },
     "1603031": {
       "competition": "Saudi Pro League",
@@ -6898,7 +6898,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-20T17:00:00+00:00",
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-08"
     },
     "1603027": {
       "competition": "Saudi Pro League",
@@ -6987,7 +6987,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-20T17:00:00+00:00",
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-08"
     },
     "1603041": {
       "competition": "Saudi Pro League",
@@ -7076,7 +7076,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-20T17:00:00+00:00",
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-08"
     },
     "1603037": {
       "competition": "Saudi Pro League",
@@ -7165,7 +7165,7 @@
       "unavailable": true,
       "competition": "Europa League",
       "date": "2026-08-20T17:00:00+00:00",
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-08"
     },
     "1603042": {
       "competition": "Saudi Pro League",
@@ -16241,7 +16241,51 @@
       "home_xg": 2.94,
       "away_xg": 1.26,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1570481": {
+      "competition": "La Liga",
+      "date": "2026-12-07T20:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "home_id": 536,
+      "away_id": 535,
+      "home_xg": 2.43,
+      "away_xg": 0.43,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550226": {
+      "competition": "Serie A",
+      "date": "2026-12-07T17:30:00+00:00",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "home_id": 517,
+      "away_id": 488,
+      "home_xg": 3.58,
+      "away_xg": 0.78,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603053": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-07T13:40:00+00:00",
+      "home": "Abha",
+      "away": "Al Kholood",
+      "home_id": 2951,
+      "away_id": 10509,
+      "home_xg": 1.12,
+      "away_xg": 1.02,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550219": {
+      "competition": "Serie A",
+      "date": "2026-12-07T19:45:00+00:00",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "home_id": 502,
+      "away_id": 490,
+      "home_xg": 3.24,
+      "away_xg": 0.25,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-07T20:40:07.762250+00:00"
+  "updated_at": "2026-12-08T19:26:05.594823+00:00"
 }
