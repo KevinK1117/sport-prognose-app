@@ -701,7 +701,7 @@
       "unavailable": true,
       "competition": "Saudi Pro League",
       "date": "2026-08-13T18:00:00+00:00",
-      "checked_at": "2026-11-25"
+      "checked_at": "2026-12-09"
     },
     "1575148": {
       "competition": "Bundesliga",
@@ -16285,7 +16285,106 @@
       "home_xg": 3.24,
       "away_xg": 0.25,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1635749": {
+      "competition": "Champions League",
+      "date": "2026-12-08T17:45:00+00:00",
+      "home": "Villarreal",
+      "away": "Sabah FA",
+      "home_id": 533,
+      "away_id": 13976,
+      "home_xg": 4.57,
+      "away_xg": 1.32,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635744": {
+      "competition": "Champions League",
+      "date": "2026-12-08T17:45:00+00:00",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "home_id": 759,
+      "away_id": 209,
+      "home_xg": 2.87,
+      "away_xg": 2.21,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635696": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "home_id": 33,
+      "away_id": 173,
+      "home_xg": 1.26,
+      "away_xg": 2.32,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635618": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Aston Villa",
+      "away": "Paris Saint Germain",
+      "home_id": 66,
+      "away_id": 85,
+      "home_xg": 1.86,
+      "away_xg": 1.86,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635633": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Bayern München",
+      "away": "Slavia Praha",
+      "home_id": 157,
+      "away_id": 560,
+      "home_xg": 1.73,
+      "away_xg": 0.98,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635699": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Napoli",
+      "away": "Club Brugge KV",
+      "home_id": 492,
+      "away_id": 569,
+      "home_xg": 2.13,
+      "away_xg": 1.41,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635615": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "home_id": 497,
+      "away_id": 228,
+      "home_xg": 0.94,
+      "away_xg": 1.41,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635626": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "home_id": 529,
+      "away_id": 50,
+      "home_xg": 1.38,
+      "away_xg": 1.03,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1635608": {
+      "competition": "Champions League",
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "AEK Athens FC",
+      "away": "Galatasaray",
+      "home_id": 575,
+      "away_id": 645,
+      "home_xg": 2.61,
+      "away_xg": 1.38,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-08T19:26:05.594823+00:00"
+  "updated_at": "2026-12-09T22:14:17.522016+00:00"
 }
