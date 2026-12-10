@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:14:17.522016+00:00",
+  "updated_at": "2026-12-10T23:55:16.298871+00:00",
   "teams": {
     "bayernmunich": {
       "name": "Bayern Munich",
@@ -871,7 +871,7 @@
       "xg_game": 1.2817,
       "xga_game": 2.3617,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -886,7 +886,7 @@
       "xg_game": 1.6714,
       "xga_game": 1.9079,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -901,7 +901,7 @@
       "xg_game": 1.6164,
       "xga_game": 1.4314,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -916,7 +916,7 @@
       "xg_game": 1.3305,
       "xga_game": 1.9216,
       "games": 19,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -931,7 +931,7 @@
       "xg_game": 1.8305,
       "xga_game": 1.2645,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -946,7 +946,7 @@
       "xg_game": 1.118,
       "xga_game": 1.922,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -961,7 +961,7 @@
       "xg_game": 1.9143,
       "xga_game": 1.8414,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -976,7 +976,7 @@
       "xg_game": 1.9415,
       "xga_game": 1.3669,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -991,7 +991,7 @@
       "xg_game": 1.8217,
       "xga_game": 1.2475,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1006,7 +1006,7 @@
       "xg_game": 1.5458,
       "xga_game": 2.245,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1021,7 +1021,7 @@
       "xg_game": 1.0871,
       "xga_game": 1.57,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1036,7 +1036,7 @@
       "xg_game": 1.2736,
       "xga_game": 1.1057,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1051,7 +1051,7 @@
       "xg_game": 1.6085,
       "xga_game": 1.577,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1066,7 +1066,7 @@
       "xg_game": 1.8624,
       "xga_game": 2.0306,
       "games": 17,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1081,7 +1081,7 @@
       "xg_game": 1.0779,
       "xga_game": 2.0729,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1096,7 +1096,7 @@
       "xg_game": 1.4377,
       "xga_game": 1.6285,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1111,7 +1111,7 @@
       "xg_game": 1.84,
       "xga_game": 1.6575,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1126,7 +1126,7 @@
       "xg_game": 1.5021,
       "xga_game": 1.4907,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1141,7 +1141,7 @@
       "xg_game": 1.2079,
       "xga_game": 1.5871,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1156,7 +1156,7 @@
       "xg_game": 1.1157,
       "xga_game": 1.4593,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1171,7 +1171,7 @@
       "xg_game": 1.1075,
       "xga_game": 1.7255,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1186,7 +1186,7 @@
       "xg_game": 1.588,
       "xga_game": 1.802,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1201,7 +1201,7 @@
       "xg_game": 1.016,
       "xga_game": 2.394,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1216,7 +1216,7 @@
       "xg_game": 2.0843,
       "xga_game": 0.9993,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1231,7 +1231,7 @@
       "xg_game": 0.8471,
       "xga_game": 1.4529,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1246,7 +1246,7 @@
       "xg_game": 1.5642,
       "xga_game": 1.9175,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1261,7 +1261,7 @@
       "xg_game": 1.44,
       "xga_game": 1.4107,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1276,7 +1276,7 @@
       "xg_game": 1.5007,
       "xga_game": 1.445,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1291,7 +1291,7 @@
       "xg_game": 0.492,
       "xga_game": 3.21,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1306,7 +1306,7 @@
       "xg_game": 1.962,
       "xga_game": 1.208,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1321,7 +1321,7 @@
       "xg_game": 2.425,
       "xga_game": 1.3143,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1336,7 +1336,7 @@
       "xg_game": 1.2221,
       "xga_game": 1.6236,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1351,7 +1351,7 @@
       "xg_game": 1.7947,
       "xga_game": 1.6435,
       "games": 17,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1367,7 +1367,7 @@
       "xg_game": 1.4936,
       "xga_game": 1.4907,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1382,7 +1382,7 @@
       "xg_game": 1.3307,
       "xga_game": 1.7014,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1397,7 +1397,7 @@
       "xg_game": 2.7144,
       "xga_game": 1.0889,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1413,7 +1413,7 @@
       "xg_game": 2.1829,
       "xga_game": 1.1343,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1428,7 +1428,7 @@
       "xg_game": 1.1657,
       "xga_game": 2.09,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1443,7 +1443,7 @@
       "xg_game": 1.601,
       "xga_game": 1.448,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1458,7 +1458,7 @@
       "xg_game": 1.2079,
       "xga_game": 1.8826,
       "games": 19,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1473,7 +1473,7 @@
       "xg_game": 2.2661,
       "xga_game": 1.6956,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1489,7 +1489,7 @@
       "xg_game": 1.8607,
       "xga_game": 1.3279,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1504,7 +1504,7 @@
       "xg_game": 1.5714,
       "xga_game": 1.6493,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1519,7 +1519,7 @@
       "xg_game": 1.414,
       "xga_game": 1.467,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1534,7 +1534,7 @@
       "xg_game": 1.705,
       "xga_game": 1.414,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1549,7 +1549,7 @@
       "xg_game": 1.5207,
       "xga_game": 1.5421,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1564,7 +1564,7 @@
       "xg_game": 0.9343,
       "xga_game": 2.03,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1579,7 +1579,7 @@
       "xg_game": 1.3614,
       "xga_game": 1.3507,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1594,7 +1594,7 @@
       "xg_game": 0.9357,
       "xga_game": 2.0343,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1609,7 +1609,7 @@
       "xg_game": 1.6342,
       "xga_game": 1.5608,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1624,7 +1624,7 @@
       "xg_game": 1.2364,
       "xga_game": 1.74,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1639,7 +1639,7 @@
       "xg_game": 1.7058,
       "xga_game": 2.1258,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1654,7 +1654,7 @@
       "xg_game": 1.8721,
       "xga_game": 1.5136,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1669,7 +1669,7 @@
       "xg_game": 1.3469,
       "xga_game": 1.5954,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1684,7 +1684,7 @@
       "xg_game": 1.3222,
       "xga_game": 2.1389,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1699,7 +1699,7 @@
       "xg_game": 1.572,
       "xga_game": 1.347,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1714,7 +1714,7 @@
       "xg_game": 3.2762,
       "xga_game": 0.9046,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1729,7 +1729,7 @@
       "xg_game": 1.1614,
       "xga_game": 1.9021,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1744,7 +1744,7 @@
       "xg_game": 1.9623,
       "xga_game": 1.4154,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1759,7 +1759,7 @@
       "xg_game": 2.212,
       "xga_game": 1.184,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1774,7 +1774,7 @@
       "xg_game": 2.0261,
       "xga_game": 1.7428,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1789,7 +1789,7 @@
       "xg_game": 1.0592,
       "xga_game": 1.8108,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1804,7 +1804,7 @@
       "xg_game": 1.6864,
       "xga_game": 1.2793,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1819,7 +1819,7 @@
       "xg_game": 1.6205,
       "xga_game": 1.4565,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1834,7 +1834,7 @@
       "xg_game": 1.2057,
       "xga_game": 1.8286,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1849,7 +1849,7 @@
       "xg_game": 1.2057,
       "xga_game": 1.6993,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1864,7 +1864,7 @@
       "xg_game": 2.1292,
       "xga_game": 2.1917,
       "games": 12,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1879,7 +1879,7 @@
       "xg_game": 1.4936,
       "xga_game": 2.2207,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1894,7 +1894,7 @@
       "xg_game": 1.2764,
       "xga_game": 1.6236,
       "games": 14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1909,7 +1909,7 @@
       "xg_game": 1.65,
       "xga_game": 1.3675,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1924,7 +1924,7 @@
       "xg_game": 1.3395,
       "xga_game": 1.4295,
       "games": 19,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1939,7 +1939,7 @@
       "xg_game": 2.1477,
       "xga_game": 1.4338,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1954,7 +1954,7 @@
       "xg_game": 2.3005,
       "xga_game": 1.3875,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1970,7 +1970,7 @@
       "xg_game": 1.469,
       "xga_game": 1.586,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -1985,7 +1985,7 @@
       "xg_game": 1.8685,
       "xga_game": 1.1735,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2000,7 +2000,7 @@
       "xg_game": 1.6265,
       "xga_game": 1.7845,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2015,7 +2015,7 @@
       "xg_game": 1.698,
       "xga_game": 1.362,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2030,7 +2030,7 @@
       "xg_game": 1.033,
       "xga_game": 1.398,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2045,7 +2045,7 @@
       "xg_game": 1.3218,
       "xga_game": 1.7176,
       "games": 17,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2060,7 +2060,7 @@
       "xg_game": 1.5653,
       "xga_game": 1.5135,
       "games": 17,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2075,7 +2075,7 @@
       "xg_game": 1.3639,
       "xga_game": 1.2239,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2090,7 +2090,7 @@
       "xg_game": 1.6344,
       "xga_game": 1.5267,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2105,7 +2105,7 @@
       "xg_game": 1.0439,
       "xga_game": 1.9883,
       "games": 18,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2120,7 +2120,7 @@
       "xg_game": 1.333,
       "xga_game": 1.4435,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2135,7 +2135,7 @@
       "xg_game": 2.7731,
       "xga_game": 1.6108,
       "games": 13,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2150,7 +2150,7 @@
       "xg_game": 1.504,
       "xga_game": 1.532,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2165,7 +2165,7 @@
       "xg_game": 1.715,
       "xga_game": 1.3955,
       "games": 20,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "higher",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2180,7 +2180,7 @@
       "xg_game": 1.612,
       "xga_game": 0.99,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2195,7 +2195,7 @@
       "xg_game": 1.224,
       "xga_game": 1.502,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2210,7 +2210,7 @@
       "xg_game": 1.616,
       "xga_game": 1.106,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2225,7 +2225,7 @@
       "xg_game": 1.962,
       "xga_game": 1.44,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2240,7 +2240,7 @@
       "xg_game": 2.1317,
       "xga_game": 2.7633,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2255,7 +2255,7 @@
       "xg_game": 1.3217,
       "xga_game": 2.3583,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2270,7 +2270,7 @@
       "xg_game": 0.9983,
       "xga_game": 1.7483,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2285,7 +2285,7 @@
       "xg_game": 1.36,
       "xga_game": 1.9417,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2300,7 +2300,7 @@
       "xg_game": 1.726,
       "xga_game": 1.982,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2315,7 +2315,7 @@
       "xg_game": 1.336,
       "xga_game": 1.64,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2330,7 +2330,7 @@
       "xg_game": 1.226,
       "xga_game": 2.064,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2345,7 +2345,7 @@
       "xg_game": 2.025,
       "xga_game": 1.285,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2360,7 +2360,7 @@
       "xg_game": 0.9883,
       "xga_game": 2.015,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2375,7 +2375,7 @@
       "xg_game": 1.264,
       "xga_game": 3.108,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2390,7 +2390,7 @@
       "xg_game": 1.69,
       "xga_game": 1.802,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2405,7 +2405,7 @@
       "xg_game": 1.564,
       "xga_game": 2.12,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2420,7 +2420,7 @@
       "xg_game": 0.96,
       "xga_game": 1.224,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2435,7 +2435,7 @@
       "xg_game": 1.75,
       "xga_game": 1.714,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2450,7 +2450,7 @@
       "xg_game": 1.426,
       "xga_game": 1.72,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2465,7 +2465,7 @@
       "xg_game": 1.578,
       "xga_game": 1.452,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2480,7 +2480,7 @@
       "xg_game": 2.586,
       "xga_game": 0.918,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2495,7 +2495,7 @@
       "xg_game": 1.3017,
       "xga_game": 3.46,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2510,7 +2510,7 @@
       "xg_game": 1.21,
       "xga_game": 1.168,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2525,7 +2525,7 @@
       "xg_game": 0.97,
       "xga_game": 1.948,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2540,7 +2540,7 @@
       "xg_game": 1.6417,
       "xga_game": 1.4217,
       "games": 6,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2555,7 +2555,7 @@
       "xg_game": 1.554,
       "xga_game": 1.876,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2570,7 +2570,7 @@
       "xg_game": 0.752,
       "xga_game": 1.988,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2585,7 +2585,7 @@
       "xg_game": 2.458,
       "xga_game": 1.244,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2600,7 +2600,7 @@
       "xg_game": 1.232,
       "xga_game": 1.594,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2615,7 +2615,7 @@
       "xg_game": 1.056,
       "xga_game": 2.412,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2630,7 +2630,7 @@
       "xg_game": 1.922,
       "xga_game": 2.396,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2645,7 +2645,7 @@
       "xg_game": 0.872,
       "xga_game": 1.596,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2660,7 +2660,7 @@
       "xg_game": 1.526,
       "xga_game": 1.31,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2675,7 +2675,7 @@
       "xg_game": 2.366,
       "xga_game": 1.132,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
@@ -2690,7 +2690,7 @@
       "xg_game": 1.71,
       "xga_game": 1.592,
       "games": 5,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "data_quality": "low",
       "low_sample": false,
       "competitions_in_sample": [
