@@ -16703,7 +16703,128 @@
       "home_xg": 2.98,
       "away_xg": 2.21,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1636216": {
+      "competition": "Europa League",
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "home_id": 3683,
+      "away_id": 413,
+      "home_xg": 1.04,
+      "away_xg": 1.44,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636240": {
+      "competition": "Europa League",
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Celje",
+      "away": "Olympiakos Piraeus",
+      "home_id": 4360,
+      "away_id": 553,
+      "home_xg": 1.06,
+      "away_xg": 1.83,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636237": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Bournemouth",
+      "away": "Plzen",
+      "home_id": 35,
+      "away_id": 567,
+      "home_xg": 2.21,
+      "away_xg": 1.78,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636292": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Lyon",
+      "away": "Union St. Gilloise",
+      "home_id": 80,
+      "away_id": 1393,
+      "home_xg": 1.84,
+      "away_xg": 2.12,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636226": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Bayer Leverkusen",
+      "away": "Beşiktaş",
+      "home_id": 168,
+      "away_id": 549,
+      "home_xg": 3.13,
+      "away_xg": 0.88,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636230": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Benfica",
+      "away": "OFI",
+      "home_id": 211,
+      "away_id": 1124,
+      "home_xg": 5.1,
+      "away_xg": 0.28,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636281": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Lech Poznan",
+      "away": "Ferencvarosi TC",
+      "home_id": 347,
+      "away_id": 651,
+      "home_xg": 0.62,
+      "away_xg": 2.03,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636209": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "home_id": 489,
+      "away_id": 746,
+      "home_xg": 2.62,
+      "away_xg": 0.49,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636322": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "home_id": 548,
+      "away_id": 4799,
+      "home_xg": 2.85,
+      "away_xg": 0.88,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636331": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Red Bull Salzburg",
+      "away": "Sparta Praha",
+      "home_id": 571,
+      "away_id": 628,
+      "home_xg": 0.99,
+      "away_xg": 0.88,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1636284": {
+      "competition": "Europa League",
+      "date": "2026-12-10T20:00:00+00:00",
+      "home": "Levski Sofia",
+      "away": "Lillestrom",
+      "home_id": 646,
+      "away_id": 321,
+      "home_xg": 1.63,
+      "away_xg": 2.22,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-12T00:20:14.397364+00:00"
+  "updated_at": "2026-12-12T23:00:31.910902+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:20:14.397364+00:00",
+  "updated_at": "2026-12-12T23:00:31.910902+00:00",
   "teams": {
     "bayernmunich": {
       "name": "Bayern Munich",
@@ -1198,11 +1198,11 @@
     "celje": {
       "name": "Celje",
       "league": "Europa League",
-      "xg_game": 1.016,
-      "xga_game": 2.394,
-      "games": 5,
+      "xg_game": 1.0233,
+      "xga_game": 2.3,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -1303,11 +1303,11 @@
     "benfica": {
       "name": "Benfica",
       "league": "Europa League",
-      "xg_game": 1.962,
-      "xga_game": 1.208,
-      "games": 5,
+      "xg_game": 2.485,
+      "xga_game": 1.0533,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2177,11 +2177,11 @@
     "olympiakospiraeus": {
       "name": "Olympiakos Piraeus",
       "league": "Europa League",
-      "xg_game": 1.612,
-      "xga_game": 0.99,
-      "games": 5,
+      "xg_game": 1.6483,
+      "xga_game": 1.0017,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2372,11 +2372,11 @@
     "lechpoznan": {
       "name": "Lech Poznan",
       "league": "Europa League",
-      "xg_game": 1.264,
-      "xga_game": 3.108,
-      "games": 5,
+      "xg_game": 1.1567,
+      "xga_game": 2.9283,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2387,11 +2387,11 @@
     "redbullsalzburg": {
       "name": "Red Bull Salzburg",
       "league": "Europa League",
-      "xg_game": 1.69,
-      "xga_game": 1.802,
-      "games": 5,
+      "xg_game": 1.5733,
+      "xga_game": 1.6483,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2432,11 +2432,11 @@
     "spartapraha": {
       "name": "Sparta Praha",
       "league": "Europa League",
-      "xg_game": 1.75,
-      "xga_game": 1.714,
-      "games": 5,
+      "xg_game": 1.605,
+      "xga_game": 1.5933,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2447,11 +2447,11 @@
     "lillestrom": {
       "name": "Lillestrom",
       "league": "Europa League",
-      "xg_game": 1.426,
-      "xga_game": 1.72,
-      "games": 5,
+      "xg_game": 1.5583,
+      "xga_game": 1.705,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2477,11 +2477,11 @@
     "unionstgilloise": {
       "name": "Union St. Gilloise",
       "league": "Europa League",
-      "xg_game": 2.586,
-      "xga_game": 0.918,
-      "games": 5,
+      "xg_game": 2.5083,
+      "xga_game": 1.0717,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2522,11 +2522,11 @@
     "torreense": {
       "name": "Torreense",
       "league": "Europa League",
-      "xg_game": 0.97,
-      "xga_game": 1.948,
-      "games": 5,
+      "xg_game": 0.955,
+      "xga_game": 2.0983,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2567,11 +2567,11 @@
     "ofi": {
       "name": "OFI",
       "league": "Europa League",
-      "xg_game": 0.752,
-      "xga_game": 1.988,
-      "games": 5,
+      "xg_game": 0.6733,
+      "xga_game": 2.5067,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2582,11 +2582,11 @@
     "besiktas": {
       "name": "Beşiktaş",
       "league": "Europa League",
-      "xg_game": 2.458,
-      "xga_game": 1.244,
-      "games": 5,
+      "xg_game": 2.195,
+      "xga_game": 1.5583,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2612,11 +2612,11 @@
     "araratarmenia": {
       "name": "Ararat-Armenia",
       "league": "Europa League",
-      "xg_game": 1.056,
-      "xga_game": 2.412,
-      "games": 5,
+      "xg_game": 1.0533,
+      "xga_game": 2.25,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2627,11 +2627,11 @@
     "necnijmegen": {
       "name": "NEC Nijmegen",
       "league": "Europa League",
-      "xg_game": 1.922,
-      "xga_game": 2.396,
-      "games": 5,
+      "xg_game": 1.8417,
+      "xga_game": 2.17,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2642,11 +2642,11 @@
     "levskisofia": {
       "name": "Levski Sofia",
       "league": "Europa League",
-      "xg_game": 0.872,
-      "xga_game": 1.596,
-      "games": 5,
+      "xg_game": 0.9983,
+      "xga_game": 1.7,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2672,11 +2672,11 @@
     "ferencvarositc": {
       "name": "Ferencvarosi TC",
       "league": "Europa League",
-      "xg_game": 2.366,
-      "xga_game": 1.132,
-      "games": 5,
+      "xg_game": 2.31,
+      "xga_game": 1.0467,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2687,11 +2687,11 @@
     "plzen": {
       "name": "Plzen",
       "league": "Europa League",
-      "xg_game": 1.71,
-      "xga_game": 1.592,
-      "games": 5,
+      "xg_game": 1.7217,
+      "xga_game": 1.695,
+      "games": 6,
       "as_of": "2026-12-12",
-      "data_quality": "low",
+      "data_quality": "medium",
       "low_sample": false,
       "competitions_in_sample": [
         "Europa League"
@@ -2746,7 +2746,7 @@
       "team": "Lens",
       "team_id": 116,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 3.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -3016,7 +3016,7 @@
       "team": "Sporting CP",
       "team_id": 228,
       "season": 2026,
-      "scored": 3.0,
+      "scored": 2.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -3117,7 +3117,7 @@
       "team_id": 228,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -4246,7 +4246,7 @@
       "team": "Lille",
       "team_id": 79,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -4486,7 +4486,7 @@
       "team": "RB Leipzig",
       "team_id": 173,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -4636,7 +4636,7 @@
       "team": "RB Leipzig",
       "team_id": 173,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 2.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5106,7 +5106,7 @@
       "team": "Inter",
       "team_id": 505,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5136,7 +5136,7 @@
       "team": "Inter",
       "team_id": 505,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5306,7 +5306,7 @@
       "team": "Inter",
       "team_id": 505,
       "season": 2026,
-      "scored": 1.0,
+      "scored": 2.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5386,7 +5386,7 @@
       "team": "Club Brugge KV",
       "team_id": 569,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5406,7 +5406,7 @@
       "team": "Club Brugge KV",
       "team_id": 569,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -5657,7 +5657,7 @@
       "team_id": 530,
       "season": 2026,
       "scored": 0.0,
-      "missed": 0.0,
+      "missed": null,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -5857,7 +5857,7 @@
       "team_id": 530,
       "season": 2026,
       "scored": 0.0,
-      "missed": 0.0,
+      "missed": null,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -5907,7 +5907,7 @@
       "team_id": 530,
       "season": 2026,
       "scored": 0.0,
-      "missed": 0.0,
+      "missed": null,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -6547,7 +6547,7 @@
       "team_id": 492,
       "season": 2026,
       "scored": 1.0,
-      "missed": 0.0,
+      "missed": 1.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -6826,7 +6826,7 @@
       "team": "Galatasaray",
       "team_id": 645,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -6846,7 +6846,7 @@
       "team": "Galatasaray",
       "team_id": 645,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -6916,7 +6916,7 @@
       "team": "Galatasaray",
       "team_id": 645,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -7887,7 +7887,7 @@
       "team_id": 157,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -8616,8 +8616,8 @@
       "team": "Lask Linz",
       "team_id": 1026,
       "season": 2026,
-      "scored": 0.0,
-      "missed": 1.0,
+      "scored": 1.0,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -8656,7 +8656,7 @@
       "team": "Lask Linz",
       "team_id": 1026,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -8707,7 +8707,7 @@
       "team_id": 1026,
       "season": 2026,
       "scored": 0.0,
-      "missed": 0.0,
+      "missed": 1.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9366,7 +9366,7 @@
       "team": "Paris Saint Germain",
       "team_id": 85,
       "season": 2026,
-      "scored": 1.0,
+      "scored": 0.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -9407,7 +9407,7 @@
       "team_id": 85,
       "season": 2026,
       "scored": 0.0,
-      "missed": 1.0,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9546,7 +9546,7 @@
       "team": "Paris Saint Germain",
       "team_id": 85,
       "season": 2026,
-      "scored": 0.0,
+      "scored": 1.0,
       "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
@@ -9817,7 +9817,7 @@
       "team_id": 157,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9827,7 +9827,7 @@
       "team_id": 157,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9867,7 +9867,7 @@
       "team_id": 505,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9927,7 +9927,7 @@
       "team_id": 492,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9977,7 +9977,7 @@
       "team_id": 569,
       "season": 2026,
       "scored": 0.0,
-      "missed": 0.0,
+      "missed": null,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -9987,7 +9987,7 @@
       "team_id": 85,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -10007,7 +10007,7 @@
       "team_id": 895,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -10017,7 +10017,7 @@
       "team_id": 116,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -10217,7 +10217,7 @@
       "team_id": 157,
       "season": 2026,
       "scored": 0.0,
-      "missed": null,
+      "missed": 0.0,
       "as_of": "2026-12-12",
       "source": "API-Football /players (historical evidence only)"
     },
@@ -10305,6 +10305,76 @@
       "name": "S. van Persie",
       "team": "Feyenoord",
       "team_id": 209,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "671021": {
+      "name": "M. Diarra",
+      "team": "Lens",
+      "team_id": 116,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "595794": {
+      "name": "Nikita Melnyk",
+      "team": "Napoli",
+      "team_id": 492,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "432595": {
+      "name": "Jannis Bärtl",
+      "team": "Bayern München",
+      "team_id": 157,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "568436": {
+      "name": "N. Codjo-Evora",
+      "team": "Bayern München",
+      "team_id": 157,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "638259": {
+      "name": "Z. Kennedy",
+      "team": "Como",
+      "team_id": 895,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "650499": {
+      "name": "K. Fustini",
+      "team": "Como",
+      "team_id": 895,
+      "season": 2026,
+      "scored": 0.0,
+      "missed": 0.0,
+      "as_of": "2026-12-12",
+      "source": "API-Football /players (historical evidence only)"
+    },
+    "644875": {
+      "name": "A. Ibrahim",
+      "team": "Lask Linz",
+      "team_id": 1026,
       "season": 2026,
       "scored": 0.0,
       "missed": 0.0,
