@@ -334,7 +334,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-09T23:30:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1635705": {
       "competition": "Champions League",
@@ -9389,7 +9389,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-19T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636309": {
       "competition": "Europa League",
@@ -9417,7 +9417,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-25T16:45:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636212": {
       "competition": "Europa League",
@@ -9445,7 +9445,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-25T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636265": {
       "competition": "Europa League",
@@ -9473,7 +9473,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-25T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636341": {
       "competition": "Europa League",
@@ -9501,7 +9501,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-26T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636344": {
       "competition": "Europa League",
@@ -9529,7 +9529,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-26T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636285": {
       "competition": "Europa League",
@@ -9557,7 +9557,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-26T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636304": {
       "competition": "Europa League",
@@ -9585,7 +9585,7 @@
       "unavailable": true,
       "competition": "Champions League",
       "date": "2026-08-26T19:00:00+00:00",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-16"
     },
     "1636251": {
       "competition": "Europa League",
@@ -17445,7 +17445,29 @@
       "home_xg": 1.41,
       "away_xg": 1.65,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1603110": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-15T14:50:00+00:00",
+      "home": "Al-Hazm",
+      "away": "Al-Qadisiyah FC",
+      "home_id": 2945,
+      "away_id": 2933,
+      "home_xg": 1.2,
+      "away_xg": 3.86,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603107": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-15T17:00:00+00:00",
+      "home": "Al-Ahli Jeddah",
+      "away": "Al-Ettifaq",
+      "home_id": 2929,
+      "away_id": 2934,
+      "home_xg": 4.63,
+      "away_xg": 0.72,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-15T03:24:02.096150+00:00"
+  "updated_at": "2026-12-16T02:53:29.788209+00:00"
 }
