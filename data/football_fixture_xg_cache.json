@@ -17500,7 +17500,29 @@
       "home_xg": 1.71,
       "away_xg": 2.59,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1603113": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-17T14:45:00+00:00",
+      "home": "Al Riyadh",
+      "away": "Al-Ittihad FC",
+      "home_id": 10511,
+      "away_id": 2938,
+      "home_xg": 0.72,
+      "away_xg": 1.58,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603111": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-17T16:00:00+00:00",
+      "home": "Al-Hilal Saudi FC",
+      "away": "Abha",
+      "home_id": 2932,
+      "away_id": 2951,
+      "home_xg": 3.62,
+      "away_xg": 0.37,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-17T14:06:13.387602+00:00"
+  "updated_at": "2026-12-18T13:43:51.370366+00:00"
 }
