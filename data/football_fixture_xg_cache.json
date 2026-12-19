@@ -10886,28 +10886,38 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490502": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "Seattle Sounders",
+      "away": "Minnesota United FC",
+      "home_id": 1595,
+      "away_id": 1612,
+      "home_xg": 2.19,
+      "away_xg": 1.78,
+      "source": "API-Football /fixtures/statistics"
     },
     "1490501": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "FC Dallas",
+      "away": "Los Angeles FC",
+      "home_id": 1597,
+      "away_id": 1616,
+      "home_xg": 0.78,
+      "away_xg": 0.95,
+      "source": "API-Football /fixtures/statistics"
     },
     "1490505": {
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-19"
     },
     "1490503": {
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-19"
     },
     "1635733": {
       "competition": "Champions League",
@@ -10932,10 +10942,15 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490504": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T00:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "Austin",
+      "away": "San Diego",
+      "home_id": 16489,
+      "away_id": 25484,
+      "home_xg": 1.58,
+      "away_xg": 2.22,
+      "source": "API-Football /fixtures/statistics"
     },
     "1635661": {
       "competition": "Champions League",
@@ -10963,7 +10978,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T01:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-19"
     },
     "1635719": {
       "competition": "Champions League",
@@ -10988,10 +11003,15 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490509": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "San Jose Earthquakes",
+      "away": "Portland Timbers",
+      "home_id": 1596,
+      "away_id": 1617,
+      "home_xg": 1.04,
+      "away_xg": 1.33,
+      "source": "API-Football /fixtures/statistics"
     },
     "1635688": {
       "competition": "Champions League",
@@ -11019,7 +11039,7 @@
       "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-19"
     },
     "1635693": {
       "competition": "Champions League",
@@ -11044,10 +11064,15 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490507": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-27T02:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "Los Angeles Galaxy",
+      "away": "Colorado Rapids",
+      "home_id": 1605,
+      "away_id": 1610,
+      "home_xg": 1.71,
+      "away_xg": 2.28,
+      "source": "API-Football /fixtures/statistics"
     },
     "1635702": {
       "competition": "Champions League",
@@ -11105,10 +11130,15 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490500": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-30T23:30:00+00:00",
-      "checked_at": "2026-12-05"
+      "home": "New York Red Bulls",
+      "away": "St. Louis City",
+      "home_id": 1602,
+      "away_id": 20787,
+      "home_xg": 1.18,
+      "away_xg": 2.24,
+      "source": "API-Football /fixtures/statistics"
     },
     "1635655": {
       "competition": "Champions League",
@@ -17522,7 +17552,84 @@
       "home_xg": 3.62,
       "away_xg": 0.37,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1575257": {
+      "competition": "Bundesliga",
+      "date": "2026-12-18T19:30:00+00:00",
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "home_id": 157,
+      "away_id": 162,
+      "home_xg": 2.27,
+      "away_xg": 1.01,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576275": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-18T17:30:00+00:00",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabrück",
+      "home_id": 171,
+      "away_id": 1324,
+      "home_xg": 1.69,
+      "away_xg": 0.91,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550241": {
+      "competition": "Serie A",
+      "date": "2026-12-18T17:30:00+00:00",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "home_id": 512,
+      "away_id": 487,
+      "home_xg": 2.77,
+      "away_xg": 2.87,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603112": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-18T13:00:00+00:00",
+      "home": "Al Khaleej Saihat",
+      "away": "Al Diriyah",
+      "home_id": 2928,
+      "away_id": 26738,
+      "home_xg": 2.08,
+      "away_xg": 3.76,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576270": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-18T17:30:00+00:00",
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "home_id": 1320,
+      "away_id": 191,
+      "home_xg": 1.42,
+      "away_xg": 0.25,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550243": {
+      "competition": "Serie A",
+      "date": "2026-12-18T19:45:00+00:00",
+      "home": "Lecce",
+      "away": "Inter",
+      "home_id": 867,
+      "away_id": 505,
+      "home_xg": 1.75,
+      "away_xg": 1.79,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603115": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-18T14:45:00+00:00",
+      "home": "Al Taawon",
+      "away": "Al-Faisaly FC",
+      "home_id": 2936,
+      "away_id": 2930,
+      "home_xg": 1.04,
+      "away_xg": 1.23,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-18T13:43:51.370366+00:00"
+  "updated_at": "2026-12-19T13:01:31.260727+00:00"
 }
