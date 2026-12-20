@@ -17629,7 +17629,249 @@
       "home_xg": 1.04,
       "away_xg": 1.23,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1575265": {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00+00:00",
+      "home": "FSV Mainz 05",
+      "away": "1. FC Köln",
+      "home_id": 164,
+      "away_id": 192,
+      "home_xg": 1.27,
+      "away_xg": 0.85,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576277": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-19T12:00:00+00:00",
+      "home": "VfL Wolfsburg",
+      "away": "Arminia Bielefeld",
+      "home_id": 161,
+      "away_id": 188,
+      "home_xg": 2.24,
+      "away_xg": 0.92,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1570501": {
+      "competition": "La Liga",
+      "date": "2026-12-19T13:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "home_id": 536,
+      "away_id": 4665,
+      "home_xg": 3.63,
+      "away_xg": 0.55,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550244": {
+      "competition": "Serie A",
+      "date": "2026-12-19T14:00:00+00:00",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "home_id": 488,
+      "away_id": 523,
+      "home_xg": 3.21,
+      "away_xg": 0.95,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557519": {
+      "competition": "Premier League",
+      "date": "2026-12-19T12:30:00+00:00",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "home_id": 55,
+      "away_id": 34,
+      "home_xg": 1.55,
+      "away_xg": 1.36,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1657004": {
+      "competition": "MLS",
+      "date": "2026-12-19T02:00:00+00:00",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "home_id": 1603,
+      "away_id": 1609,
+      "home_xg": 2.0,
+      "away_xg": 0.31,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1575259": {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00+00:00",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "home_id": 168,
+      "away_id": 169,
+      "home_xg": 2.08,
+      "away_xg": 1.32,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576276": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-19T12:00:00+00:00",
+      "home": "FC St. Pauli",
+      "away": "Hertha BSC",
+      "home_id": 186,
+      "away_id": 159,
+      "home_xg": 2.22,
+      "away_xg": 2.49,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1570502": {
+      "competition": "La Liga",
+      "date": "2026-12-19T15:15:00+00:00",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "home_id": 532,
+      "away_id": 540,
+      "home_xg": 0.91,
+      "away_xg": 0.91,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550237": {
+      "competition": "Serie A",
+      "date": "2026-12-19T17:00:00+00:00",
+      "home": "AC Milan",
+      "away": "Como",
+      "home_id": 489,
+      "away_id": 895,
+      "home_xg": 1.7,
+      "away_xg": 1.89,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557518": {
+      "competition": "Premier League",
+      "date": "2026-12-19T15:00:00+00:00",
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "home_id": 35,
+      "away_id": 1346,
+      "home_xg": 1.88,
+      "away_xg": 1.26,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1575261": {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00+00:00",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "home_id": 170,
+      "away_id": 185,
+      "home_xg": 2.23,
+      "away_xg": 1.49,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576274": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-19T12:00:00+00:00",
+      "home": "Karlsruher SC",
+      "away": "Dynamo Dresden",
+      "home_id": 785,
+      "away_id": 183,
+      "home_xg": 1.32,
+      "away_xg": 3.96,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1570499": {
+      "competition": "La Liga",
+      "date": "2026-12-19T17:30:00+00:00",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "home_id": 727,
+      "away_id": 533,
+      "home_xg": 2.18,
+      "away_xg": 2.33,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1550238": {
+      "competition": "Serie A",
+      "date": "2026-12-19T19:45:00+00:00",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "home_id": 497,
+      "away_id": 496,
+      "home_xg": 0.98,
+      "away_xg": 2.55,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557524": {
+      "competition": "Premier League",
+      "date": "2026-12-19T15:00:00+00:00",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "home_id": 50,
+      "away_id": 64,
+      "home_xg": 2.27,
+      "away_xg": 0.48,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1575264": {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00+00:00",
+      "home": "SV Elversberg",
+      "away": "Hamburger SV",
+      "home_id": 1660,
+      "away_id": 175,
+      "home_xg": 2.49,
+      "away_xg": 0.44,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1576269": {
+      "competition": "2. Bundesliga",
+      "date": "2026-12-19T19:30:00+00:00",
+      "home": "VfL Bochum",
+      "away": "1. FC Magdeburg",
+      "home_id": 176,
+      "away_id": 179,
+      "home_xg": 0.82,
+      "away_xg": 1.68,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1570495": {
+      "competition": "La Liga",
+      "date": "2026-12-19T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "home_id": 529,
+      "away_id": 548,
+      "home_xg": 3.13,
+      "away_xg": 1.0,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557522": {
+      "competition": "Premier League",
+      "date": "2026-12-19T15:00:00+00:00",
+      "home": "Leeds",
+      "away": "Fulham",
+      "home_id": 63,
+      "away_id": 36,
+      "home_xg": 3.96,
+      "away_xg": 0.34,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1575258": {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T17:30:00+00:00",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "home_id": 173,
+      "away_id": 165,
+      "home_xg": 4.6,
+      "away_xg": 0.61,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557523": {
+      "competition": "Premier League",
+      "date": "2026-12-19T17:30:00+00:00",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "home_id": 40,
+      "away_id": 47,
+      "home_xg": 1.73,
+      "away_xg": 1.39,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-19T13:01:31.260727+00:00"
+  "updated_at": "2026-12-20T13:09:23.421437+00:00"
 }
