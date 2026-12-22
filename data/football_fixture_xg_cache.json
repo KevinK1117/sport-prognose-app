@@ -18091,7 +18091,51 @@
       "home_xg": 1.64,
       "away_xg": 1.55,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1570494": {
+      "competition": "La Liga",
+      "date": "2026-12-21T20:00:00+00:00",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "home_id": 531,
+      "away_id": 543,
+      "home_xg": 2.33,
+      "away_xg": 1.77,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557521": {
+      "competition": "Premier League",
+      "date": "2026-12-21T20:00:00+00:00",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "home_id": 49,
+      "away_id": 66,
+      "home_xg": 1.47,
+      "away_xg": 1.48,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603051": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-21T14:45:00+00:00",
+      "home": "Al Riyadh",
+      "away": "Al-Hilal Saudi FC",
+      "home_id": 10511,
+      "away_id": 2932,
+      "home_xg": 0.29,
+      "away_xg": 4.12,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603048": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-21T17:00:00+00:00",
+      "home": "Al-Ittihad FC",
+      "away": "Al Shabab",
+      "home_id": 2938,
+      "away_id": 2940,
+      "home_xg": 1.75,
+      "away_xg": 3.21,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-21T16:45:56.917321+00:00"
+  "updated_at": "2026-12-22T14:53:40.125677+00:00"
 }
