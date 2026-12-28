@@ -18212,7 +18212,40 @@
       "home_xg": 1.01,
       "away_xg": 2.19,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1557528": {
+      "competition": "Premier League",
+      "date": "2026-12-27T14:00:00+00:00",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "home_id": 1346,
+      "away_id": 49,
+      "home_xg": 1.35,
+      "away_xg": 1.99,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557534": {
+      "competition": "Premier League",
+      "date": "2026-12-27T16:30:00+00:00",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "home_id": 33,
+      "away_id": 65,
+      "home_xg": 0.62,
+      "away_xg": 1.07,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557529": {
+      "competition": "Premier League",
+      "date": "2026-12-27T19:00:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "home_id": 52,
+      "away_id": 42,
+      "home_xg": 0.63,
+      "away_xg": 1.38,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-27T14:20:38.224681+00:00"
+  "updated_at": "2026-12-28T17:37:45.532331+00:00"
 }
