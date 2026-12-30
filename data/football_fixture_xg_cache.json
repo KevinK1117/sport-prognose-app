@@ -331,10 +331,15 @@
       "source": "API-Football /fixtures/statistics"
     },
     "1490454": {
-      "unavailable": true,
       "competition": "MLS",
       "date": "2026-09-09T23:30:00+00:00",
-      "checked_at": "2026-12-16"
+      "home": "DC United",
+      "away": "Columbus Crew",
+      "home_id": 1615,
+      "away_id": 1613,
+      "home_xg": 2.51,
+      "away_xg": 0.81,
+      "source": "API-Football /fixtures/statistics"
     },
     "1635705": {
       "competition": "Champions League",
@@ -18245,7 +18250,40 @@
       "home_xg": 0.63,
       "away_xg": 1.38,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1557546": {
+      "competition": "Premier League",
+      "date": "2026-12-29T19:30:00+00:00",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "home_id": 47,
+      "away_id": 51,
+      "home_xg": 2.29,
+      "away_xg": 1.39,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557542": {
+      "competition": "Premier League",
+      "date": "2026-12-29T19:30:00+00:00",
+      "home": "Hull City",
+      "away": "Leeds",
+      "home_id": 64,
+      "away_id": 63,
+      "home_xg": 0.18,
+      "away_xg": 2.33,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557540": {
+      "competition": "Premier League",
+      "date": "2026-12-29T20:15:00+00:00",
+      "home": "Everton",
+      "away": "Manchester City",
+      "home_id": 45,
+      "away_id": 50,
+      "home_xg": 0.85,
+      "away_xg": 0.54,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-29T15:42:08.612508+00:00"
+  "updated_at": "2026-12-30T14:57:31.276475+00:00"
 }
