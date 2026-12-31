@@ -18283,7 +18283,84 @@
       "home_xg": 0.85,
       "away_xg": 0.54,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1557544": {
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "home_id": 33,
+      "away_id": 746,
+      "home_xg": 1.64,
+      "away_xg": 0.33,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557545": {
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Newcastle",
+      "away": "Nottingham Forest",
+      "home_id": 34,
+      "away_id": 65,
+      "home_xg": 1.58,
+      "away_xg": 2.19,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557541": {
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "home_id": 36,
+      "away_id": 42,
+      "home_xg": 1.23,
+      "away_xg": 3.1,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557539": {
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "home_id": 52,
+      "away_id": 35,
+      "home_xg": 0.69,
+      "away_xg": 3.13,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557538": {
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Coventry",
+      "away": "Brentford",
+      "home_id": 1346,
+      "away_id": 55,
+      "home_xg": 1.08,
+      "away_xg": 2.56,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557543": {
+      "competition": "Premier League",
+      "date": "2026-12-30T20:15:00+00:00",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "home_id": 57,
+      "away_id": 49,
+      "home_xg": 0.24,
+      "away_xg": 2.11,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1557537": {
+      "competition": "Premier League",
+      "date": "2026-12-30T20:15:00+00:00",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "home_id": 66,
+      "away_id": 40,
+      "home_xg": 2.23,
+      "away_xg": 3.39,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-30T14:57:31.276475+00:00"
+  "updated_at": "2026-12-31T15:11:05.808682+00:00"
 }
