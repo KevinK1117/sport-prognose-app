@@ -18360,7 +18360,40 @@
       "home_xg": 2.23,
       "away_xg": 3.39,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1603118": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-31T13:10:00+00:00",
+      "home": "Al-Ettifaq",
+      "away": "Al-Fayha",
+      "home_id": 2934,
+      "away_id": 2944,
+      "home_xg": 2.45,
+      "away_xg": 1.23,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603121": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-31T15:10:00+00:00",
+      "home": "Al Kholood",
+      "away": "Al-Hazm",
+      "home_id": 10509,
+      "away_id": 2945,
+      "home_xg": 2.57,
+      "away_xg": 2.06,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603120": {
+      "competition": "Saudi Pro League",
+      "date": "2026-12-31T17:00:00+00:00",
+      "home": "Al-Ittihad FC",
+      "away": "Al Taawon",
+      "home_id": 2938,
+      "away_id": 2936,
+      "home_xg": 1.37,
+      "away_xg": 0.66,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2026-12-31T15:11:05.808682+00:00"
+  "updated_at": "2027-01-01T15:42:00.888717+00:00"
 }
