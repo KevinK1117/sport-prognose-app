@@ -18393,7 +18393,51 @@
       "home_xg": 1.37,
       "away_xg": 0.66,
       "source": "API-Football /fixtures/statistics"
+    },
+    "1557552": {
+      "competition": "Premier League",
+      "date": "2027-01-01T20:00:00+00:00",
+      "home": "Leeds",
+      "away": "Everton",
+      "home_id": 63,
+      "away_id": 45,
+      "home_xg": 2.25,
+      "away_xg": 0.77,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603116": {
+      "competition": "Saudi Pro League",
+      "date": "2027-01-01T12:50:00+00:00",
+      "home": "Abha",
+      "away": "Al-Fateh",
+      "home_id": 2951,
+      "away_id": 2931,
+      "home_xg": 2.0,
+      "away_xg": 0.57,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603124": {
+      "competition": "Saudi Pro League",
+      "date": "2027-01-01T14:00:00+00:00",
+      "home": "NEOM",
+      "away": "Al-Ahli Jeddah",
+      "home_id": 10513,
+      "away_id": 2929,
+      "home_xg": 0.94,
+      "away_xg": 0.55,
+      "source": "API-Football /fixtures/statistics"
+    },
+    "1603122": {
+      "competition": "Saudi Pro League",
+      "date": "2027-01-01T16:30:00+00:00",
+      "home": "Al-Nassr",
+      "away": "Al-Hilal Saudi FC",
+      "home_id": 2939,
+      "away_id": 2932,
+      "home_xg": 0.98,
+      "away_xg": 0.63,
+      "source": "API-Football /fixtures/statistics"
     }
   },
-  "updated_at": "2027-01-01T15:42:00.888717+00:00"
+  "updated_at": "2027-01-02T14:20:44.154708+00:00"
 }
